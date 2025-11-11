@@ -1,0 +1,137 @@
+# .claudeignore
+#
+# 此文件指定 Claude Code 在处理项目时应该忽略的文件和目录
+# 格式类似于 .gitignore
+#
+# 最佳实践：
+# - 排除大型二进制文件和构建产物
+# - 排除依赖目录（node_modules, vendor 等）
+# - 排除临时文件和缓存
+# - 排除敏感信息文件
+# - 保留对理解项目结构重要的配置文件
+
+# 依赖目录
+node_modules/
+vendor/
+venv/
+.venv/
+__pycache__/
+.Python
+*.egg-info/
+dist/
+build/
+
+# 构建产物
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.class
+*.pyc
+*.pyo
+target/
+out/
+bin/
+obj/
+
+# 日志文件
+*.log
+logs/
+*.log.*
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE 和编辑器配置
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+*.sublime-*
+
+# 环境变量和密钥
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+secrets/
+credentials.json
+
+# 缓存
+.cache/
+*.cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.eslintcache
+.parcel-cache/
+.next/
+.nuxt/
+.gatsby/
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 大型数据文件
+*.csv
+*.tsv
+*.dat
+*.data
+data/
+datasets/
+
+# 媒体文件（可选，根据项目需要调整）
+*.mp4
+*.avi
+*.mov
+*.mp3
+*.wav
+*.flac
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# 测试覆盖率报告
+coverage/
+.coverage
+*.cover
+htmlcov/
+.nyc_output/
+
+# 文档生成产物（如果是自动生成的）
+# docs/_build/
+# site/
+
+# 操作系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 版本控制
+.git/
+.svn/
+.hg/
+
+# 包管理器锁文件（通常应该包含，但如果太大可以排除）
+# package-lock.json
+# yarn.lock
+# Cargo.lock
+# Gemfile.lock
